@@ -1,0 +1,10 @@
+import { quranData } from "./quranData";
+
+export const suratPendek = quranData; // We fetched exact 23 surahs
+
+export const bacaanSholat = [
+  { id: "berwudhu", nama: "Bacaan Setelah Berwudhu", arab: "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ...", latin: "Asyhadu an laa ilaaha illallaah wahdahu laa syariika lah, wa asyhadu anna muhammadan 'abduhu wa rasuuluh...", terjemah: "Aku bersaksi bahwa tiada tuhan selain Allah Yang Maha Esa, tiada sekutu bagi-Nya, dan aku bersaksi bahwa Muhammad adalah hamba dan utusan-Nya...", audio: "/assets/audio/bacaan-sholat/berwudhu.mp3" },
+  { id: "duduk-antara-dua-sujud", nama: "Duduk Antara Dua Sujud", arab: "رَبِّ اغْفِرْ لِي، وَارْحَمْنِي، وَاجْبُرْنِي، وَارْفَعْنِي، وَارْزُقْنِي، وَاهْدِنِي، وَعَافِنِي، وَاعْفُ عَنِّي", latin: "Rabbighfirlii, warhamnii, wajburnii, warfa'nii, warzuqnii, wahdinii, wa'aafinii, wa'fu 'annii", terjemah: "Ya Tuhanku, ampunilah aku, rahmatilah aku, cukupkanlah aku, angkatlah derajatku, berikanlah rezeki kepadaku, berikanlah petunjuk kepadaku, berikanlah kesehatan kepadaku, dan ampunilah aku.", audio: "/assets/audio/bacaan-sholat/duduk-antara-dua-sujud.mp3" },
+  { id: "iftitah", nama: "Iftitah", arab: "اللَّهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، وَسُبْحَانَ اللَّهِ بُكْرَةً وَأَصِيلًا...", latin: "Allahu akbar kabiira, walhamdu lillaahi katsiira, wa subhaanallahi bukratan wa asiila...", terjemah: "Allah Maha Besar dengan sebesar-besarnya, segala puji bagi Allah dengan pujian yang banyak, dan Maha Suci Allah pada waktu pagi dan petang...", audio: "/assets/audio/bacaan-sholat/iftitah.mp3" },
+  { id: "tasyahud-awal", nama: "Tasyahud Awal", arab: "التَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ لِلَّهِ...", latin: "Attahiyyaatul mubaarakaatush shalawaatuth thayyibaatu lillaah...", terjemah: "Segala penghormatan, keberkahan, shalawat, dan kebaikan adalah milik Allah...", audio: "/assets/audio/bacaan-sholat/tasyahud-awal.mp3" },
+];
